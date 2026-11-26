@@ -1,0 +1,42 @@
+{
+  "id": "./",
+  "name": "تحدي الأبطال - Ultimate Football Challenge",
+  "short_name": "تحدي الأبطال",
+  "description": "برنامج مسابقات كرة قدم تلفزيوني بأربع جولات: ماذا تعرف، المزاد، الجرس، ومسيرة لاعب.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#05070d",
+  "theme_color": "#05070d",
+  "categories": ["games", "sports", "entertainment", "education"],
+  "icons": [
+    { "src": "icons/icon-48.png", "sizes": "48x48", "type": "image/png" },
+    { "src": "icons/icon-72.png", "sizes": "72x72", "type": "image/png" },
+    { "src": "icons/icon-96.png", "sizes": "96x96", "type": "image/png" },
+    { "src": "icons/icon-128.png", "sizes": "128x128", "type": "image/png" },
+    { "src": "icons/icon-144.png", "sizes": "144x144", "type": "image/png" },
+    { "src": "icons/icon-152.png", "sizes": "152x152", "type": "image/png" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-256.png", "sizes": "256x256", "type": "image/png" },
+    { "src": "icons/icon-384.png", "sizes": "384x384", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "مسابقة جديدة", "short_name": "جديدة", "url": "./#/new", "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }] },
+    { "name": "بنك الأسئلة", "short_name": "الأسئلة", "url": "./#/admin", "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }] },
+    { "name": "شاشة العرض", "short_name": "العرض", "url": "./#/display", "icons": [{ "src": "icons/icon-96.png", "sizes": "96x96" }] }
+  ],
+  "screenshots": [
+    { "src": "screenshots/wide-stage.png", "sizes": "1280x720", "type": "image/png", "form_factor": "wide", "label": "شاشة العرض التلفزيونية" },
+    { "src": "screenshots/wide-host.png", "sizes": "1280x720", "type": "image/png", "form_factor": "wide", "label": "لوحة تحكم المقدم" },
+    { "src": "screenshots/narrow-home.png", "sizes": "390x844", "type": "image/png", "form_factor": "narrow", "label": "الشاشة الرئيسية" },
+    { "src": "screenshots/narrow-host.png", "sizes": "390x844", "type": "image/png", "form_factor": "narrow", "label": "إدارة المسابقة من الهاتف" }
+  ]
+}
